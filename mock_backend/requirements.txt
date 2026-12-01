@@ -2,6 +2,6 @@
 fastapi==0.136.1
 uvicorn[standard]==0.54.0
 pydantic==2.14.3
-httpx==0.28.1
+httpx==0.29.0
 # Baza stref czasowych dla zoneinfo.ZoneInfo("Europe/Warsaw") — Windows jej nie ma w systemie.
 tzdata==2026.6
